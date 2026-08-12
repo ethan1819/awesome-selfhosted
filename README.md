@@ -2360,3 +2360,7 @@ The list of authors can be found in the [AUTHORS](https://github.com/awesome-sel
 ## See also
 
 - [local-face-photo-search](https://github.com/ethan1819/face_search) — 100% local face photo search. Optional self-hosting-style distribution.
+
+## See also
+
+- [local-face-photo-search](https://github.com/ethan1819/face_search) — 100% local face photo search.
